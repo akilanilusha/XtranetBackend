@@ -120,7 +120,7 @@ sequenceDiagram
     participant API as IdentityService
 
     User->>API: GET /v0/permissions/me/tenant/{tenantId}  (Bearer token)
-    API->>API: read valid_tenant_ids claim; if tenantId not in it,<br/>require a cross-tenant role or Forbid (403)
+    API->>API: read valid_tenant_ids claim, then if tenantId not in it,<br/>require a cross-tenant role or Forbid (403)
     API->>API: union(tenant-specific role perms, global/cross-tenant role perms)
     API-->>User: 200 [permission keys]
 
