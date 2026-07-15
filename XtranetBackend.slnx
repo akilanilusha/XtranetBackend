@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IdentityService/IdentityService.csproj" Id="3d0294b5-89d9-437a-adf7-7c45fbd1e5f5" />
+  <Project Path="WebApplication1/WebApplication1.csproj" Id="e1851787-a9b0-48dd-ad92-f4b18df589b2" />
+</Solution>
